@@ -1,40 +1,32 @@
-A journey of a thousand miles begins with a single step.
-You will find a thing. It may be important.
-The leader you seek is the one with the highest id.
-Good things come to those who wait for a timeout.
-Today is a good day to try something new.
-A quiet answer is still an answer. Silence, after T seconds, is not.
-You will soon be elected to something. Try to stay up.
-Your patience will be rewarded, probably within three retries.
-A small kindness today returns to you as a large one tomorrow.
-The best time to plant a tree was twenty years ago. The second best time is now.
-Someone is thinking of you. They are waiting for your acknowledgement.
-Every crash is a chance to recover with a clean state.
-You are stronger than the last failure you survived.
-An unexpected message will brighten your afternoon.
-Do not fear the higher node. It, too, can fail.
-Fortune favors those who write things down in safe storage.
-A friend asks only for your time, not your money.
-Your hard work is about to pay off. Keep your heartbeat steady.
-The cookie is not the fortune. The fortune is not the cookie.
-Two nodes that agree are better than three that argue.
-You will take a pleasant trip in the near future.
-Simplicity is the ultimate sophistication.
-When in doubt, hold an election.
-A new perspective will come with the new season.
-He who halts the others must also tell them why.
-Your ability to listen is your greatest strength.
-Happiness is a short round trip time.
-Now is the time to try something you have never done.
-Even the strongest leader is replaced when it stops answering.
-You will be hungry again in one hour.
-Help! I'm being held prisoner in a Kubernetes cluster.
-The answer you seek is cached somewhere. Do not trust it.
-Believe in yourself, and others will too.
-A pleasant surprise is waiting for you in your logs.
-Small steps every day add up to great distances.
-You will receive a reply. Eventually.
-Good news will come to you from far away, over UDP.
-The early bird gets the worm, but the second mouse gets the cheese.
-Every ending is a new leader election.
-Your curiosity will lead you somewhere worth going.
+You will soon find the thing you lost. It was in the other jacket.
+Someone you met once remembers your name. You do not remember theirs.
+Call your grandmother. She knows why.
+The umbrella you leave at home is the one you will need.
+Your next haircut will be fine. Not great. Fine.
+A stranger will hold the door for you. You will be too far away to make it worth it.
+Next Tuesday will feel like a Monday.
+You will be asked if you have a moment. You do not.
+The leftovers in the fridge are older than you think.
+You will finally reply to that email. Too late, but you will.
+A small dog will judge you this week.
+You will find money in a pocket. It will be eleven cents.
+You will say "you too" to a waiter who told you to enjoy your meal.
+Today your coffee will be exactly the right temperature for four seconds.
+Your plants believe in you. Water them anyway.
+You will lie awake tonight thinking about something you said in 2014.
+Your password expires soon. Choose wisely.
+The bus is late. So are you. Nobody will notice.
+You will read the terms and conditions. Just kidding.
+The cookie was the fortune all along. Eat it.
+Your lucky number is the one you skipped.
+Nobody bigger answered. You are the leader now. Do not let it go to your head.
+The one with the highest number is in charge. This is not how families work.
+If no one answers within one second, assume you are the boss.
+Your leader has stopped responding. Congratulations on your promotion.
+You will be replaced in two seconds. Do not take it personally.
+You were the leader once. Then you got deleted.
+This fortune was served by the leader. The others were jealous.
+Pod number three is back and wants its job back.
+Even winners get sent back to the lobby.
+You don't always get what you want out of an legendary chest.
+Don't judge a gun by its rarity. 
