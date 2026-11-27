@@ -1,6 +1,4 @@
-/* Fortune Cookie: a handmade card on a warm table.
-   Every color, radius, shadow, font and timing lives on :root and is
-   redefined for night mode below. */
+/* Colors, sizes and timings are variables on :root, redefined for night mode below. */
 
 :root {
   --font-serif: "Fraunces", "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
@@ -161,7 +159,7 @@
   }
 }
 
-/* ---------- Page ---------- */
+/* Page */
 
 *,
 *::before,
@@ -206,7 +204,7 @@ body::before {
   outline-offset: 3px;
 }
 
-/* ---------- Toolbar: style and theme toggles ---------- */
+/* Toolbar: style and theme toggles */
 
 .toolbar {
   position: absolute;
@@ -260,7 +258,7 @@ body::before {
   transform: rotate(-50deg) scale(0.6);
 }
 
-/* ---------- Card ---------- */
+/* Card */
 
 .card {
   position: relative;
@@ -340,7 +338,7 @@ body::before {
   transform: rotate(45deg);
 }
 
-/* ---------- Stage: cookie + slip ---------- */
+/* Stage: cookie + slip */
 
 .stage {
   position: relative;
@@ -443,7 +441,7 @@ body::before {
     opacity var(--t-close) linear;
 }
 
-/* Two small vermilion marks, like a printed slip. */
+/* Two small red marks on the slip. */
 .slip::before,
 .slip::after {
   content: "";
@@ -516,7 +514,7 @@ body::before {
   100% { opacity: 0; transform: translate(var(--dx), var(--dy)); }
 }
 
-/* ---------- Controls ---------- */
+/* Controls */
 
 .controls {
   display: flex;
@@ -630,7 +628,7 @@ body::before {
   100% { opacity: 0; }
 }
 
-/* ---------- Footer ---------- */
+/* Footer */
 
 .footer {
   position: relative;
@@ -645,10 +643,8 @@ body::before {
 
 .footer p { margin: 0; }
 
-/* ---------- Chinese style (the lantern button) ----------
-   Lacquer red and gold with a meander lattice, hanging lanterns, the Chinese title
-   幸运饼干 ("fortune cookie") and a 福 ("good fortune") seal on the slip.
-   Works with both light and night mode. */
+/* Chinese style (the lantern button)
+   Red and gold, lanterns, the title 幸运饼干 ("fortune cookie") and a 福 seal on the slip. */
 
 :root[data-style="festive"]:not([data-theme="dark"]) {
   --bg: #9b1b22;
@@ -865,14 +861,14 @@ body::before {
   .lantern { animation: none; }
 }
 
-/* ---------- Small screens ---------- */
+/* Small screens */
 
 @media (max-width: 420px) {
   .slip { --lines: 4; padding: 18px 22px; }
   .eyebrow { letter-spacing: 0.16em; }
 }
 
-/* ---------- Reduced motion: cross-fades instead of movement ---------- */
+/* Reduced motion: cross-fades instead of movement */
 
 @media (prefers-reduced-motion: reduce) {
   .half,

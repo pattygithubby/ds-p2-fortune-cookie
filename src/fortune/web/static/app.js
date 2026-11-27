@@ -1,15 +1,9 @@
-/* Fortune Cookie: app.js. Plain JavaScript, no libraries. */
 (function () {
   "use strict";
 
-  /* ==================================================================
-     DEMO MODE (open the page with ?demo)
-     A small fake API so the page can be previewed and recorded without
-     a server. Fortunes come from the list below with 10–40 ms latency.
-     Every 5th request starts a simulated failover: about 4 s of network
-     errors and 503 "not the leader" replies, after which the leader
-     changes 3 → 2 → 3 … (pods bully-3 / bully-2).
-     ================================================================== */
+  // Demo mode (?demo): a fake API for previewing the page without a server.
+  // Every 5th request simulates a failover: about 4 s of network errors and 503s,
+  // then the leader switches between 3 and 2.
   var DEMO = new URLSearchParams(location.search).has("demo");
 
   var demoApi = (function () {
@@ -62,9 +56,7 @@
     };
   })();
 
-  /* ==================================================================
-     Server API and retry policy
-     ================================================================== */
+  // Server API and retry policy
   var REQUEST_TIMEOUT_MS = 3000;
   var BACKOFF_START_MS = 250;
   var BACKOFF_MAX_MS = 1000;
@@ -128,9 +120,7 @@
     throw new Error("unavailable");
   }
 
-  /* ==================================================================
-     Page
-     ================================================================== */
+  // Page
   var root = document.documentElement;
   var $ = function (id) { return document.getElementById(id); };
   var stage = $("stage");
@@ -167,8 +157,8 @@
     }
   }
 
-  // Resolves the moment the closing halves meet: when their transform transition ends,
-  // at once if there is no transition (reduced motion), or after a timeout as a safety net.
+  // Resolves when the closing halves meet. The timeout covers reduced motion,
+  // where there is no transition to wait for.
   function halvesMeet() {
     return new Promise(function (resolve) {
       if (parseFloat(getComputedStyle(halfL).transitionDuration) === 0) return resolve();
@@ -263,9 +253,7 @@
 
   button.addEventListener("click", getAnotherCookie);
 
-  /* ==================================================================
-     Theme: follows the system until the visitor picks one.
-     ================================================================== */
+  // Theme: follows the system until the visitor picks one.
   var THEME_KEY = "fortune-theme";
   var media = window.matchMedia ? matchMedia("(prefers-color-scheme: dark)") : null;
 
@@ -299,9 +287,7 @@
     else if (media.addListener) media.addListener(follow);
   }
 
-  /* ==================================================================
-     Style: classic or Chinese ("festive"), remembered per visitor.
-     ================================================================== */
+  // Style: classic or Chinese ("festive"), remembered per visitor.
   var STYLE_KEY = "fortune-style";
   var styleToggle = $("style-toggle");
 
@@ -319,6 +305,5 @@
     try { localStorage.setItem(STYLE_KEY, style); } catch (e) { /* storage blocked */ }
   });
 
-  // First fortune on page load.
   getAnotherCookie();
 })();

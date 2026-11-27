@@ -50,8 +50,6 @@ FIELDS = ["t", "latency_ms", "status", "error", "leader", "pod"]
 PODS = ["bully-1", "bully-2", "bully-3"]
 
 
-# ---------------------------------------------------------------- client side
-
 async def fetch(session: aiohttp.ClientSession, url: str) -> dict:
     start = time.time()
     status, error, leader, pod = 0, "", "", ""
@@ -207,7 +205,7 @@ def cmd_run(args) -> None:
     print(f"wrote {args.out}.csv, {args.out}.json, {args.out}-pods.log")
 
 
-# ---------------------------------------------------------------- analysis
+# Analysis
 
 LOG_LINE = re.compile(r"^(\S+) \S+ (\S+): (.*)$")
 

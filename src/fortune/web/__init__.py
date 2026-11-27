@@ -1,1 +1,1 @@
-"""HTTP layer: the aiohttp app, its routes and the static page."""
+"""The aiohttp app and the static page."""

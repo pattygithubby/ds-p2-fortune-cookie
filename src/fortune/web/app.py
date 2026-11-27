@@ -1,4 +1,4 @@
-"""The aiohttp application factory.
+"""The web app.
 
 Routes:
     GET /              static/index.html                      (leader only)
@@ -11,7 +11,7 @@ Routes:
 Only the leader hosts the website. A follower answers the leader-only routes with 503 and
 the current leader's id. Normally no traffic reaches a follower, because it never passes the
 readiness probe. It can for a moment after a takeover, while the old leader is still listed
-in the Service, and the page then simply retries.
+in the Service, and the page then retries.
 """
 
 import socket

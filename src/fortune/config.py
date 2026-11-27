@@ -1,4 +1,4 @@
-"""All settings for the website, read from the environment in one place.
+"""Website settings from the environment.
 
 The election itself is configured by the BULLY_* variables, which are read by
 bully.__main__.Config (see src/bully/__main__.py) and are not repeated here.
@@ -10,8 +10,6 @@ from dataclasses import dataclass
 
 @dataclass(frozen=True)
 class Config:
-    """Settings for the web side of one pod."""
-
     web_port: int = 8080
     log_level: str = "INFO"
 

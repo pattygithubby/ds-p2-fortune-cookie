@@ -1,6 +1,6 @@
-"""Adapter between the bully package and the website.
+"""Connects the bully package to the website.
 
-This is the only module that knows about both sides. It runs one Bully node in a
+This is the only module that imports bully. It runs one Bully node in a
 background thread and answers one question for the web layer: is this pod the leader?
 
 The bully package is used exactly as `python -m bully node` uses it: Config.from_env(),

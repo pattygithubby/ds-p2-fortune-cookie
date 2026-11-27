@@ -1,4 +1,4 @@
-"""Smoke tests for the scaffolding: every module imports, and the config reads its defaults."""
+"""Every module imports, and the config reads its defaults."""
 
 import importlib
 

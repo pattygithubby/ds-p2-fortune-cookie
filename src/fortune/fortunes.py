@@ -1,4 +1,4 @@
-"""Where the fortunes come from. By default, one fortune per line in data/fortunes.txt."""
+"""Fortunes, one per line in data/fortunes.txt."""
 
 import random
 from importlib.resources import files
@@ -9,8 +9,6 @@ DEFAULT_FILE = files("fortune") / "data" / "fortunes.txt"
 
 
 class FortuneSource:
-    """Holds the fortunes in memory and hands out a random one."""
-
     def __init__(self, path: Path | Traversable | None = None):
         self.path = path or DEFAULT_FILE
         # Read once at start-up: every request is then served from memory
@@ -20,5 +18,4 @@ class FortuneSource:
             raise ValueError(f"no fortunes in {self.path}")
 
     def random(self) -> str:
-        """Return one fortune, chosen at random."""
         return random.choice(self.fortunes)
